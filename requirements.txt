@@ -1,0 +1,13 @@
+# Map pipeline (DEM, projection, hillshade compositing, GeoJSON)
+numpy>=1.26
+scipy>=1.11
+Pillow>=10.0
+pyproj>=3.6
+shapely>=2.0
+pyshp>=2.3
+rasterio>=1.3
+requests>=2.31
+
+# TTS alignment & audio quality control
+faster-whisper>=1.0
+pypinyin>=0.51

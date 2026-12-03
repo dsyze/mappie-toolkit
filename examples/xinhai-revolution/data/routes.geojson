@@ -1,0 +1,956 @@
+{
+ "type": "FeatureCollection",
+ "_note": "行军路线、示意线，scene 为出现的场景；前缀含义见 src/map/MapLayer.tsx 的 styleOf。都是示意。",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a01",
+    "scene": "S01",
+    "owner": "gm",
+    "win": [
+     0.429,
+     0.592
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.325,
+      30.548
+     ],
+     [
+      114.315,
+      30.538
+     ],
+     [
+      114.305,
+      30.528
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_03",
+    "scene": "S03",
+    "owner": "gold",
+    "win": [
+     0.606,
+     0.949
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      139.69,
+      35.69
+     ],
+     [
+      132.0,
+      33.0
+     ],
+     [
+      124.0,
+      28.0
+     ],
+     [
+      118.0,
+      24.5
+     ],
+     [
+      113.6,
+      23.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rail_06a",
+    "scene": "S06",
+    "owner": "gold",
+    "win": [
+     0.866,
+     0.926
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      104.07,
+      30.67
+     ],
+     [
+      105.6,
+      30.4
+     ],
+     [
+      106.55,
+      29.56
+     ],
+     [
+      108.4,
+      30.8
+     ],
+     [
+      111.29,
+      30.69
+     ],
+     [
+      112.5,
+      30.4
+     ],
+     [
+      114.28,
+      30.6
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rail_06b",
+    "scene": "S06",
+    "owner": "gold",
+    "win": [
+     0.889,
+     0.961
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.31,
+      30.55
+     ],
+     [
+      113.6,
+      29.4
+     ],
+     [
+      112.94,
+      28.23
+     ],
+     [
+      112.9,
+      26.9
+     ],
+     [
+      113.0,
+      25.0
+     ],
+     [
+      113.26,
+      23.13
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_08",
+    "scene": "S08",
+    "owner": "qj",
+    "win": [
+     0.013,
+     0.229
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.31,
+      30.55
+     ],
+     [
+      113.3,
+      30.4
+     ],
+     [
+      111.29,
+      30.69
+     ],
+     [
+      109.5,
+      30.9
+     ],
+     [
+      106.55,
+      29.56
+     ],
+     [
+      105.5,
+      30.2
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a10",
+    "scene": "S10",
+    "owner": "gm",
+    "win": [
+     0.245,
+     0.688
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.325,
+      30.548
+     ],
+     [
+      114.315,
+      30.538
+     ],
+     [
+      114.305,
+      30.528
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a10b",
+    "scene": "S10",
+    "owner": "gm",
+    "win": [
+     0.848,
+     0.954
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.305,
+      30.528
+     ],
+     [
+      114.3,
+      30.542
+     ],
+     [
+      114.301,
+      30.551
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_11",
+    "scene": "S11",
+    "owner": "qj",
+    "win": [
+     0.126,
+     0.423
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.303,
+      30.56
+     ],
+     [
+      114.303,
+      30.566
+     ],
+     [
+      114.302,
+      30.571
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_11b",
+    "scene": "S11",
+    "owner": "qj",
+    "win": [
+     0.423,
+     0.653
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.33,
+      30.57
+     ],
+     [
+      114.335,
+      30.59
+     ],
+     [
+      114.34,
+      30.61
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_12a",
+    "scene": "S12",
+    "owner": "gold",
+    "win": [
+     0.893,
+     0.948
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.31,
+      30.55
+     ],
+     [
+      116.0,
+      31.8
+     ],
+     [
+      118.78,
+      32.06
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_12b",
+    "scene": "S12",
+    "owner": "gold",
+    "win": [
+     0.893,
+     0.948
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.31,
+      30.55
+     ],
+     [
+      112.9,
+      29.2
+     ],
+     [
+      112.94,
+      28.23
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_12c",
+    "scene": "S12",
+    "owner": "gold",
+    "win": [
+     0.893,
+     0.948
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.31,
+      30.55
+     ],
+     [
+      112.0,
+      32.5
+     ],
+     [
+      108.94,
+      34.27
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_12d",
+    "scene": "S12",
+    "owner": "gold",
+    "win": [
+     0.893,
+     0.948
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.31,
+      30.55
+     ],
+     [
+      115.4,
+      29.4
+     ],
+     [
+      115.89,
+      28.68
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rail_14",
+    "scene": "S14",
+    "owner": "gold",
+    "win": [
+     0.015,
+     0.27
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      116.4,
+      39.9
+     ],
+     [
+      115.46,
+      38.87
+     ],
+     [
+      114.51,
+      38.04
+     ],
+     [
+      114.35,
+      36.1
+     ],
+     [
+      114.0,
+      34.75
+     ],
+     [
+      114.07,
+      32.13
+     ],
+     [
+      113.92,
+      30.92
+     ],
+     [
+      114.28,
+      30.6
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a15",
+    "scene": "S15",
+    "owner": "qj",
+    "win": [
+     0.056,
+     0.409
+    ],
+    "until": "S15"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      113.92,
+      30.92
+     ],
+     [
+      114.1,
+      30.78
+     ],
+     [
+      114.335,
+      30.645
+     ],
+     [
+      114.29,
+      30.618
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a16",
+    "scene": "S16",
+    "owner": "gm",
+    "win": [
+     0.157,
+     0.385
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      116.5,
+      30.2
+     ],
+     [
+      115.4,
+      30.3
+     ],
+     [
+      114.6,
+      30.5
+     ],
+     [
+      114.31,
+      30.55
+     ],
+     [
+      114.25,
+      30.555
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a17a",
+    "scene": "S17",
+    "owner": "gm",
+    "win": [
+     0.071,
+     0.277
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.25,
+      30.555
+     ],
+     [
+      114.27,
+      30.585
+     ],
+     [
+      114.28,
+      30.605
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a17b",
+    "scene": "S17",
+    "owner": "qj",
+    "win": [
+     0.277,
+     0.476
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.13,
+      30.625
+     ],
+     [
+      114.14,
+      30.6
+     ],
+     [
+      114.15,
+      30.59
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_17",
+    "scene": "S17",
+    "owner": "gm",
+    "win": [
+     0.781,
+     0.953
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.25,
+      30.555
+     ],
+     [
+      114.31,
+      30.55
+     ],
+     [
+      115.0,
+      30.6
+     ],
+     [
+      116.2,
+      30.9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_18",
+    "scene": "S18",
+    "owner": "gold",
+    "win": [
+     0.44,
+     0.527
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      114.1,
+      30.53
+     ],
+     [
+      114.25,
+      30.575
+     ],
+     [
+      114.33,
+      30.6
+     ],
+     [
+      114.45,
+      30.66
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a25a",
+    "scene": "S25",
+    "owner": "gm",
+    "win": [
+     0.3,
+     0.578
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      119.45,
+      32.2
+     ],
+     [
+      119.2,
+      32.18
+     ],
+     [
+      118.96,
+      32.13
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "a25b",
+    "scene": "S25",
+    "owner": "gm",
+    "win": [
+     0.403,
+     0.578
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      119.2,
+      31.8
+     ],
+     [
+      119.0,
+      31.92
+     ],
+     [
+      118.82,
+      32.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_25",
+    "scene": "S25",
+    "owner": "qj",
+    "win": [
+     0.829,
+     0.955
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      118.78,
+      32.06
+     ],
+     [
+      118.4,
+      32.6
+     ],
+     [
+      117.9,
+      33.4
+     ],
+     [
+      117.18,
+      34.26
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_28",
+    "scene": "S28",
+    "owner": "gold",
+    "win": [
+     0.342,
+     0.753
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      116.4,
+      39.9
+     ],
+     [
+      117.6,
+      36.5
+     ],
+     [
+      119.5,
+      33.5
+     ],
+     [
+      121.47,
+      31.23
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_29",
+    "scene": "S29",
+    "owner": "gold",
+    "win": [
+     0.778,
+     0.937
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      127.5,
+      28.5
+     ],
+     [
+      124.5,
+      30.0
+     ],
+     [
+      122.5,
+      30.9
+     ],
+     [
+      121.47,
+      31.23
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_32",
+    "scene": "S32",
+    "owner": "gold",
+    "win": [
+     0.774,
+     0.951
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      113.9,
+      31.2
+     ],
+     [
+      114.5,
+      34.0
+     ],
+     [
+      115.6,
+      37.5
+     ],
+     [
+      116.4,
+      39.9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_34",
+    "scene": "S34",
+    "owner": "qg",
+    "win": [
+     0.597,
+     0.679
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      91.13,
+      29.65
+     ],
+     [
+      90.0,
+      28.5
+     ],
+     [
+      89.0,
+      27.4
+     ],
+     [
+      88.4,
+      26.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "line_37",
+    "scene": "S37",
+    "owner": "gold",
+    "win": [
+     0.724,
+     0.956
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      118.78,
+      32.06
+     ],
+     [
+      117.6,
+      35.0
+     ],
+     [
+      116.4,
+      39.9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dash_38",
+    "scene": "S38",
+    "owner": "gold",
+    "win": [
+     0.014,
+     0.25
+    ]
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      116.75,
+      38.7
+     ],
+     [
+      116.6,
+      39.2
+     ],
+     [
+      116.46,
+      39.8
+     ]
+    ]
+   }
+  }
+ ]
+}

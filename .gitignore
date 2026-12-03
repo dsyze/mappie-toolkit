@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Remotion
+node_modules/
+.remotion/
+npm-debug.log*
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Large downloadable geodata & models (rebuilt or fetched via scripts)
+shared/geodata/raw/
+shared/models/
+
+# Large binary outputs & media (put full-res assets in Releases or rebuild locally)
+examples/*/out/
+examples/*/assets/
+examples/*/build/voiceover-raw/
+examples/*/build/voiceover-web/
+examples/*/build/colab-batch/
+examples/*/build/check-layout/
+examples/*/build/provs.json
+examples/*/build/*.log
+examples/*/public/basemap.jpg
+examples/*/public/bgm.mp3
+examples/*/public/fonts/
+examples/*/public/media/
+*.mp4
+*.mov
+*.mkv
+*.wav
+!shared/tts/mappie_oss_ref.wav
+
+# OS
+.DS_Store
+Thumbs.db

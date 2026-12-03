@@ -1,0 +1,20 @@
+# 本期读音表（同 shared/tts/polyphones.tsv 格式，优先）：词	送给 fish 的写法	正确读音	来源
+瑞澂	瑞成	ruìchéng	生僻字，湖广总督（S09、S11）
+张凤翙	张凤惠	zhāngfènghuì	生僻字，陕西都督（S19）
+蔡锷	蔡鄂	càiè	生僻字，云南都督（S20）
+荫昌	印昌	yìnchāng	荫读 yìn（S14）
+冯国璋	冯国章	féngguózhāng	生僻字（S15、S17）
+彭楚藩	彭楚帆	péngchǔfān	藩 fān，防读 pān（S09）
+萍浏醴	萍流理	pínglíulǐ	生僻字，萍乡、浏阳、醴陵（S04）
+段祺瑞	段其瑞	duànqíruì	生僻字（S32）
+载沣	宰丰	zǎifēng	载读 zǎi，沣生僻（S27）
+重九	虫九	chóngjiǔ	重读 chóng（S20 重九起义）
+滦州	栾州	luánzhōu	生僻字（S24）
+溥仪	普仪	pǔyí	防读 bó（S36）
+驻藏	驻葬	zhùzàng	藏读 zàng（S34）
+藏军	葬军	zàngjūn	藏读 zàng（S34）
+都督	嘟督	dūdū	都读 dū，防读 dōu（S12、S19–S22、S34）
+钦差	亲拆	qīnchāi	差读 chāi（S15 钦差大臣）
+天堡城	天宝城	tiānbǎochéng	堡读 bǎo，防读 pù/bǔ（S25）
+哗变	华变	huábiàn	哗读 huá（S34）
+阳夏	阳下	yángxià	汉阳、夏口合称，读 xià，防读 jiǎ（S18）

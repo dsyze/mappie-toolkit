@@ -1,0 +1,47 @@
+{
+  "account_id": "ditubing",
+  "account_name": "地图饼",
+  "bvid": "BV1AoWC64ERn",
+  "title": "地图推演：辛亥革命：五个月，清帝退位（1911–1912）",
+  "desc": "",
+  "tags": [
+    "人文历史档案馆",
+    "历史",
+    "战争",
+    "中国",
+    "辛亥革命"
+  ],
+  "video_path": "projects/china-modern-history/071-xinhai-revolution/out/final-1080p-raw.mp4",
+  "covers": {
+    "landscape": "projects/china-modern-history/071-xinhai-revolution/out/cover-bili-4x3.png",
+    "vertical_3x4": "projects/china-modern-history/071-xinhai-revolution/out/cover-douyin-3x4.png"
+  },
+  "wip_tools": [
+    "Remotion",
+    "脚本"
+  ],
+  "platforms": {
+    "bilibili": {
+      "status": "published",
+      "bvid": "BV1AoWC64ERn",
+      "state_desc": "开放浏览",
+      "ptime": "2026-11-13 18:56",
+      "dtime": ""
+    },
+    "douyin": {
+      "status": "published",
+      "matched_title": "辛亥革命：五个月，清帝退位（1911–1912）",
+      "item_id": "7707855237196893000",
+      "match_score": 0.95,
+      "synced_at": "2026-12-02T18:54:33-08:00"
+    },
+    "weixin_channels": {
+      "status": "published",
+      "matched_title": "辛亥革命：五个月，清帝退位（1911–1912）",
+      "item_id": "export/UzFfBgAAxL6mCGUkBiWQk8zT4DCadqMREC61nWTyTutjUos5pg",
+      "match_score": 0.95,
+      "synced_at": "2026-12-02T18:54:50-08:00"
+    }
+  },
+  "updated_at": "2026-12-02T18:54:56-08:00"
+}

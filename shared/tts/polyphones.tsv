@@ -1,0 +1,28 @@
+# 多音字读音表：fish-speech 读错（或可能读错）的词，送给 fish 时换成右边的同音写法；字幕仍显示原文。
+# 格式（Tab 分隔）：词	送给 fish 的写法	正确读音	来源
+# 只收「词」不收单字，避免误伤别的词；同音写法尽量选常用、无歧义的字。
+# 听出新的读错就加一行，所有项目共用（docs/AUTHORITY.md「中文配音」）。
+重装备	众装备	zhòng zhuāng bèi	004 S08 读成 chóng
+重创	众创	zhòng chuāng	预防
+重兵	众兵	zhòng bīng	预防
+重镇	众镇	zhòng zhèn	预防
+重炮	众炮	zhòng pào	预防
+重武器	众武器	zhòng wǔ qì	预防
+重型	众型	zhòng xíng	预防
+重围	虫围	chóng wéi	预防
+重整	虫整	chóng zhěng	预防
+长津湖	常津湖	cháng jīn hú	预防（pypinyin 都判成 zhǎng）
+长甸河	常甸河	cháng diàn hé	预防（pypinyin 判成 zhǎng）
+点将	点匠	diǎn jiàng	预防
+统率	统帅	tǒng shuài	预防
+补给	补挤	bǔ jǐ	预防
+率部	帅部	shuài bù	预防（pypinyin 判成 lǜ）
+等率	等帅	děng shuài	预防（008 S19「李杜等率」，pypinyin 判成 lǜ）
+调停	条停	tiáo tíng	预防（008 S16「列强调停」易读成「强调」）
+长达	常达	cháng dá	预防（pypinyin 判成 zhǎng）
+营长	营掌	yíng zhǎng	预防（009 S11，pypinyin 判成 cháng）
+长约	常约	cháng yuē	预防（010 S07「东西长约」，pypinyin 判成 zhǎng）
+济南	挤南	jǐ nán	预防（030 S15，易读成 jì）
+参谋长	参谋掌	cān móu zhǎng	预防（030 S21，pypinyin 判成 cháng）
+海参崴	海身崴	hǎi shēn wēi	预防（049 S35，参易读 cān）
+归还	归环	guī huán	预防（049 S34，还易读 hái）

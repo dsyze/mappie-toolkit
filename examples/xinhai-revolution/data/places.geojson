@@ -1,0 +1,2046 @@
+{
+ "type": "FeatureCollection",
+ "_note": "地名点：城市 / 战场、点位（battle）/ 省名、地区（sea）；camp 是位置点，不显示名字。名称按 1911–1912 年；武汉三镇内各点为示意。",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wuchang",
+    "name": "武昌",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.31,
+     30.55
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hankou",
+    "name": "汉口",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.28,
+     30.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hanyang",
+    "name": "汉阳",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.25,
+     30.555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chuwangtai",
+    "name": "楚望台",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.305,
+     30.528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "baoshanli",
+    "name": "宝善里",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.295,
+     30.597
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "liujiamiao",
+    "name": "刘家庙",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.335,
+     30.645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dazhimen",
+    "name": "大智门",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.29,
+     30.618
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "arsenal",
+    "name": "汉阳兵工厂",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.255,
+     30.565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xiaogan",
+    "name": "孝感",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.92,
+     30.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xinyang",
+    "name": "信阳",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.07,
+     32.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zhangde",
+    "name": "彰德",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     36.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "beijing",
+    "name": "北京",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.4,
+     39.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tianjin",
+    "name": "天津",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.2,
+     39.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "baoding",
+    "name": "保定",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46,
+     38.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "luanzhou",
+    "name": "滦州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.7,
+     39.74
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "shijiazhuang",
+    "name": "石家庄",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.51,
+     38.04
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jinan",
+    "name": "济南",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.0,
+     36.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "taiyuan",
+    "name": "太原",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.55,
+     37.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xian",
+    "name": "西安",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.94,
+     34.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xuzhou",
+    "name": "徐州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.18,
+     34.26
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "changsha",
+    "name": "长沙",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.94,
+     28.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jiujiang",
+    "name": "九江",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     29.71
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nanchang",
+    "name": "南昌",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.89,
+     28.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kunming",
+    "name": "昆明",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     102.71,
+     25.04
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "guiyang",
+    "name": "贵阳",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.71,
+     26.58
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "shanghai",
+    "name": "上海",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.47,
+     31.23
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hangzhou",
+    "name": "杭州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.16,
+     30.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "suzhou",
+    "name": "苏州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.62,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nanjing",
+    "name": "南京",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.78,
+     32.06
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zhenjiang",
+    "name": "镇江",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.45,
+     32.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tianbao",
+    "name": "天堡城",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.86,
+     32.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "guilin",
+    "name": "桂林",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.29,
+     25.27
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "anqing",
+    "name": "安庆",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.05,
+     30.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "guangzhou",
+    "name": "广州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.26,
+     23.13
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "huanghuagang",
+    "name": "黄花岗",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.29,
+     23.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fuzhou",
+    "name": "福州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.3,
+     26.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chongqing",
+    "name": "重庆",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.55,
+     29.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chengdu",
+    "name": "成都",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.07,
+     30.67
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yichang",
+    "name": "宜昌",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.29,
+     30.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pingxiang",
+    "name": "萍乡",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.85,
+     27.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "liuyang",
+    "name": "浏阳",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.63,
+     28.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "liling",
+    "name": "醴陵",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.5,
+     27.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zhennanguan",
+    "name": "镇南关",
+    "kind": "battle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.76,
+     22.02
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "huanggang",
+    "name": "黄冈",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.0,
+     23.68
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "qinzhou",
+    "name": "钦州",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.65,
+     21.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hekou",
+    "name": "河口",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.95,
+     22.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kulun",
+    "name": "库伦",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.92,
+     47.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lhasa",
+    "name": "拉萨",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.13,
+     29.65
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yili",
+    "name": "伊犁",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.3,
+     43.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dihua",
+    "name": "迪化",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.6,
+     43.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tokyo",
+    "name": "东京",
+    "kind": "city"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.69,
+     35.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_hb",
+    "name": "湖北",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.3,
+     31.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_hun",
+    "name": "湖南",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.7,
+     28.200000000000003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_shx",
+    "name": "陕西",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.9,
+     35.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_jx",
+    "name": "江西",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     28.200000000000003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_sx",
+    "name": "山西",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.3,
+     38.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_yn",
+    "name": "云南",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.5,
+     25.400000000000002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_gz",
+    "name": "贵州",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.7,
+     27.400000000000002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_zj",
+    "name": "浙江",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1,
+     29.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_js",
+    "name": "江苏",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     33.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_gx",
+    "name": "广西",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.8,
+     24.400000000000002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_ah",
+    "name": "安徽",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.2,
+     32.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_gd",
+    "name": "广东",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.4,
+     24.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_fj",
+    "name": "福建",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.2,
+     26.700000000000003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_sd",
+    "name": "山东",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.0,
+     36.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_sc",
+    "name": "四川",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.0,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_zl",
+    "name": "直隶",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5,
+     39.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_hn",
+    "name": "河南",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_gs",
+    "name": "甘肃",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8,
+     36.800000000000004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_xj",
+    "name": "新疆",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0,
+     42.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_ft",
+    "name": "奉天",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.8,
+     42.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_jl",
+    "name": "吉林",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0,
+     44.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "prov_hl",
+    "name": "黑龙江",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5,
+     48.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mongolia",
+    "name": "外蒙古",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.0,
+     46.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tibet",
+    "name": "西 藏",
+    "kind": "sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.0,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_w_west",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5,
+     39.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_w_east",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     134.75,
+     48.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_w_north",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.35,
+     53.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_w_south",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.6,
+     18.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gong8",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.325,
+     30.548
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_yamen",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3,
+     30.555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gm10a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.36,
+     30.585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gm10b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.38,
+     30.52
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gm10c",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.33,
+     30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_ship11",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.3,
+     30.578
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_zb11",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.348,
+     30.627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_li12",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.37,
+     30.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tl03",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     128.0,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_ty03",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.69,
+     36.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_wenxue",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     30.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gongjin",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     30.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_dfa",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.6,
+     31.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_dfb",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.8,
+     30.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_yc14a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.0,
+     33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_yc14b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     32.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_yc14c",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.7,
+     31.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_ysk",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.9,
+     36.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fgz15",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.25,
+     30.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gm15",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.35,
+     30.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_hx16",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.2,
+     30.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_hill17a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.14,
+     30.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_hill17b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.125,
+     30.54
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_hill17c",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.14,
+     30.51
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fgz17",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.12,
+     30.64
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_jdf",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.4,
+     28.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_zfh",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     109.6,
+     34.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gm25a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.25,
+     32.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gm25b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.95,
+     31.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_zx25",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.65,
+     32.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_wlz",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9,
+     38.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_ysk27",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.95,
+     40.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_zf27",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     39.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tsy",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.3,
+     40.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_wtf",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.9,
+     31.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_sun29",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.9,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_lzf",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.3,
+     32.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_dqr",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.9,
+     31.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_ysk37",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.9,
+     40.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_cyp",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     40.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_kulun33",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.4,
+     48.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_lhasa34",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.0,
+     31.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_gzym",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.2,
+     23.08
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tz1",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.45,
+     30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tz2",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.75,
+     30.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tz3",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.7,
+     31.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tz4",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.1,
+     31.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tz5",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.2,
+     29.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tz6",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.5,
+     29.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fire15a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.27,
+     30.585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fire15b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.29,
+     30.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fire15c",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.275,
+     30.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_bomb18a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.32,
+     30.545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_bomb18b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.335,
+     30.565
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_tsy28",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.9,
+     31.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fire38a",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.38,
+     39.92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "c_fire38b",
+    "name": "",
+    "kind": "camp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.42,
+     39.88
+    ]
+   }
+  }
+ ]
+}

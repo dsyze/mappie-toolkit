@@ -1,0 +1,14 @@
+{
+ "source": "中国地图 1∶1000万 (界线版 有邻国 无河流 线划(二).eps",
+ "review_number": "GS(2023)2762号",
+ "central_meridian_check": 105,
+ "graticule_points": 140,
+ "graticule_rms_units": 0.479,
+ "unit_km_at_scale": "about 3.5 km per EPS unit at 1:1000万",
+ "coast_vs_naturalearth_median_km": 1.75,
+ "coast_p90_km": 9.07,
+ "segments": 1243,
+ "dash_dot_segments": 115,
+ "length_deg_sum": 285.7,
+ "use": "成片标注审图号；国界从第810帧（1949年）起显示。对标准地图内容的再编辑如需公开出版，按地图审核规定办理。"
+}

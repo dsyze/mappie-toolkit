@@ -1,0 +1,1869 @@
+{
+ "type": "FeatureCollection",
+ "_note": "分区种子点。initial 为开场（S01，1911.10）的状态，history 为易手记录（场景号:势力）。行省按今省级区划拼合，示意。",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rest0000",
+    "name": "海面",
+    "initial": "other",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     149.504,
+     32.999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tw0000",
+    "name": "台湾",
+    "initial": "jpl",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.0,
+     23.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hb0000",
+    "name": "湖北",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S01",
+      "owner": "gm"
+     },
+     {
+      "scene": "S03",
+      "owner": "qg"
+     },
+     {
+      "scene": "S11",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.3,
+     31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hun0000",
+    "name": "湖南",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S19",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.7,
+     27.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "shx0000",
+    "name": "陕西",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S19",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.9,
+     35.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jx0000",
+    "name": "江西",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S20",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.8,
+     27.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sx0000",
+    "name": "山西",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S20",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     112.3,
+     37.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yn0000",
+    "name": "云南",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S20",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.5,
+     24.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gz0000",
+    "name": "贵州",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S21",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     106.7,
+     26.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zj0000",
+    "name": "浙江",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S21",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.1,
+     29.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "js0000",
+    "name": "江苏",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S21",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     119.5,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gx0000",
+    "name": "广西",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S22",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.8,
+     23.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ah0000",
+    "name": "安徽",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S22",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.2,
+     31.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gd0000",
+    "name": "广东",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S22",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.4,
+     23.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fj0000",
+    "name": "福建",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S22",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.2,
+     26.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sd0000",
+    "name": "山东",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S23",
+      "owner": "gm"
+     },
+     {
+      "scene": "S23",
+      "owner": "qg"
+     },
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.0,
+     36.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sc0000",
+    "name": "四川",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S23",
+      "owner": "gm"
+     },
+     {
+      "scene": "S39",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.0,
+     30.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zl0000",
+    "name": "直隶",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.5,
+     38.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hn0000",
+    "name": "河南",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     113.6,
+     34.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gs0000",
+    "name": "甘肃",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.8,
+     36.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "xj0000",
+    "name": "新疆",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.0,
+     41.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ft0000",
+    "name": "奉天",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.8,
+     41.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jl0000",
+    "name": "吉林",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.0,
+     43.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hl0000",
+    "name": "黑龙江",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.5,
+     47.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0000",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.0,
+     27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0001",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.0,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0002",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.0,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0003",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.0,
+     33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0004",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.0,
+     39.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0005",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.0,
+     39.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0006",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     99.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0007",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     105.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0008",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     111.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0009",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0010",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.0,
+     51.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0011",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     99.0,
+     51.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fan0012",
+    "name": "藩部（示意）",
+    "initial": "qg",
+    "history": [
+     {
+      "scene": "S36",
+      "owner": "pq"
+     }
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     123.0,
+     51.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pm0000",
+    "name": "帕米尔",
+    "initial": "qgf",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.803,
+     38.344
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0000",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0001",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0002",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0003",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0004",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0005",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.018,
+     50.195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0006",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0007",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0008",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0009",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0010",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0011",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0012",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0013",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0014",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0015",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0016",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0017",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     159.18,
+     56.433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0018",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0019",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0020",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0021",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0022",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0023",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0024",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0025",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0026",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     116.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0027",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0028",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     132.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0029",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ru0030",
+    "name": "俄国",
+    "initial": "ru",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     148.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0000",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     96.684,
+     4.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0001",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     117.159,
+     5.513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0002",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.244,
+     7.698
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0003",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.667,
+     7.879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0004",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.943,
+     8.007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0005",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     118.679,
+     9.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0006",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.992,
+     10.014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0007",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.899,
+     10.776
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0008",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     122.588,
+     11.176
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0009",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     125.168,
+     11.812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0010",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0011",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     108.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0012",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     124.0,
+     12.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0013",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.133,
+     12.893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0014",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.733,
+     15.584
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0015",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0016",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0017",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0018",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0019",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0020",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0021",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0022",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0023",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.0,
+     28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0024",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     131.144,
+     32.485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0025",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     133.373,
+     33.551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0026",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0,
+     36.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0027",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0,
+     36.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0028",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.0,
+     36.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0029",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.0,
+     36.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0030",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.001,
+     38.649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nb0031",
+    "name": "邻国",
+    "initial": "nb",
+    "history": []
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     143.338,
+     43.462
+    ]
+   }
+  }
+ ]
+}
