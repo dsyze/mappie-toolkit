@@ -6,6 +6,10 @@
 
 ---
 
+
+https://github.com/user-attachments/assets/409b4b99-6aa0-44c5-baba-5eac470c86d5
+
+
 ## 核心理念
 
 1. **绝不用 AI 编造地图**：真实 DEM 高程 + 开源自然地理矢量自建底图，历史疆域、行军路线与地名全部由代码按统一地理参照（`basemap.meta.json`）精准投影。
