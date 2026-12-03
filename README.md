@@ -4,6 +4,8 @@
 >
 > An open-source toolkit for producing documentary-grade historical map animations using real elevation data (Copernicus DEM), headless Blender 3D hillshade, Remotion programmatic video, and automated Chinese TTS alignment & QC.
 
+🎬 **完整官方示例成片（1080p · 13:43，《辛亥革命（1911–1912）》）**：[B 站在线观看（BV1Hgk1zHEgn）](https://www.bilibili.com/video/BV1Hgk1zHEgn/)
+
 ---
 
 
