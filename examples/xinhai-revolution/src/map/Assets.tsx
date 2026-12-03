@@ -180,7 +180,7 @@ const UnitLabel: React.FC<{ text: string; size: number; pos: NonNullable<Asset["
 // 图标是否沿一条会画出来的路线走（不是 path_ 隐形航迹、air_ 航线）：这种图标要让到线边，不压在箭头线上（AUTHORITY §15.2「箭头」）
 const onDrawnRoute = (id: string) => !id.startsWith("path_") && !id.startsWith("air_");
 
-// 本帧各图标的位置（底图像素）、显隐和大小。AssetGroup 画图标、tools/map/check_overlap.mjs 查箭头压图标都用它
+// 本帧各图标的位置（底图像素）、显隐和大小。AssetGroup 画图标、tools/map/check_layout.mjs 查箭头压图标都用它
 export const assetUnits = (a: Asset, t: SceneTiming, frame: number, cam: Camera) => {
   const r = a.on ? route(a.on) : undefined;
   const airRoute = !!r && r.id.startsWith("air_");

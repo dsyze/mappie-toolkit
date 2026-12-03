@@ -5,7 +5,7 @@ import { place } from "./map/data";
 import { FONT } from "./fonts";
 import { GOLD, Placeholder, SceneTiming, sceneAt } from "./story";
 
-// 已交付的 AI 素材（scripts/prepare_assets.py 生成到 public/media/）。不在表里的 ID 仍显示占位框。
+// 已整理的素材（scripts/prepare_photos.py 生成到 public/media/）。不在表里的 ID 仍显示占位框。
 // 全部静音：全片只有旁白。
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const outExpo = Easing.bezier(0.16, 1, 0.3, 1);
@@ -30,7 +30,7 @@ export const SMALL_PIP = { right: 24, bottom: 170, width: 560, height: 315 };
 // box：覆盖默认画中画位置。全国大图镜头已推到最远、无法再让位，东部城市会落在默认框下，改用小框缩到角上。
 type Pip = { pip: string; ink?: { text: string; x: number; top: number; size: number }; box?: typeof PIP };
 
-// 已整理的素材（scripts/prepare_assets.py 生成到 public/media/）
+// 已整理的素材（scripts/prepare_photos.py 生成到 public/media/）
 const PHOTOS: Record<string, Pip | Overlay> = {
   // 071：Commons 公有领域图 7 张（scripts/fetch_photos.py 查授权、下载；scripts/prepare_photos.py 裁成 1600×900；作者、授权见 photo-sources.json）
   "S03-P01": { pip: "S03-P01.jpg" }, // 孙中山 1905

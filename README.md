@@ -123,3 +123,8 @@ npx remotion render XinhaiRevolution out/final-1080p.mp4 --crf=16 --gl=angle --c
 - **上游依赖提示**：渲染引擎 Remotion 遵循 [Remotion License](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)（个人与 ≤3 人团队免费，≥4 人商业公司须另行购置 Remotion 许可）。
 - **地图合规提示**：本工具包仅提供技术管线与示例。如使用本工具包制作并公开发布涉及中国版图的地图视频，请务必严格遵守国家标准地图规范与相关审图要求。
 - **品牌声明**：「地图饼 / MapPie」频道名称、标识与主频道专属配音音色不属于 MIT 授权范围。
+
+---
+
+> 🧩 **给频道老粉的小彩蛋**：仓库代码注释里特意保留了一些真实的工程踩坑记录和三位数期号（例如 `048`、`067`、`094` 等），对照 B 站「地图饼」合集还能翻到当年对应的“名场面”出处。
+
