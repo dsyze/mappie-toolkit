@@ -105,11 +105,14 @@ npx remotion render XinhaiRevolution out/final-1080p.mp4 --crf=16 --gl=angle --c
 
 ## 许可与合规说明
 
-- **源代码**：采用 [MIT License](LICENSE) 开源。
+完整第三方素材、数据源、字体、配乐与上游软件许可清单请见 **[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)**。核心要点：
+
+- **源代码与开源示例配音**：采用 [MIT License](LICENSE) 开源（示例配音为独立生成的开源专属声线，与主频道声线完全隔离）。
 - **示例工程第三方素材**：
-  - 历史照片均取自 Wikimedia Commons **公有领域（Public Domain）**，逐张来源与校验哈希记录在 `examples/xinhai-revolution/photo-sources.json`。
+  - 7 张历史照片均取自 Wikimedia Commons **公有领域（Public Domain）**，逐张来源与校验哈希记录在 `examples/xinhai-revolution/photo-sources.json`。
   - 示例配乐采用 Kevin MacLeod《Crusade - Heavy Industry》（**CC BY 4.0**，使用请按要求署名）。
   - 字体采用 Google Noto 思源宋体 `NotoSerifSC`（**SIL OFL 1.1**）。
-  - 地形与自然地理数据来源：Copernicus DEM、Natural Earth（Public Domain）。
+  - 地形与自然地理数据来源：Copernicus DEM（须保留 ESA/DLR/Airbus 署名）、Natural Earth（Public Domain）。
+- **上游依赖提示**：渲染引擎 Remotion 遵循 [Remotion License](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)（个人与 ≤3 人团队免费，≥4 人商业公司须另行购置 Remotion 许可）。
 - **地图合规提示**：本工具包仅提供技术管线与示例。如使用本工具包制作并公开发布涉及中国版图的地图视频，请务必严格遵守国家标准地图规范与相关审图要求。
 - **品牌声明**：「地图饼 / MapPie」频道名称、标识与主频道专属配音音色不属于 MIT 授权范围。

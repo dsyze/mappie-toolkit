@@ -20,6 +20,7 @@ shared/geodata/raw/
 shared/models/
 
 # Large binary outputs & media (put full-res assets in Releases or rebuild locally)
+release/
 examples/*/out/
 examples/*/assets/
 examples/*/build/voiceover-raw/
