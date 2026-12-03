@@ -6,9 +6,10 @@
 
 ## 1. 本仓库原创代码与开源示例语音
 
-- **范围**：`tools/`、`workflows/`、`examples/xinhai-revolution/src/`、`data/`、`scripts/`、文档与配置。
-- **许可**：[MIT License](LICENSE)。
-- **开源示例语音**：`shared/tts/mappie_oss_ref.wav` 与 `examples/xinhai-revolution/public/voiceover/S01–S39.mp3` 为专为本开源项目独立生成的合成参考音及示例旁白（与「地图饼」主频道声线完全隔离），允许按 MIT 协议用于测试、学习与二次开发。
+- **原创代码**：`tools/`、`workflows/`、`examples/xinhai-revolution/src/`、`data/`、`scripts/`、文档与配置，全部采用 [MIT License](LICENSE)。
+- **开源示例语音（重要区分）**：
+  - `shared/tts/mappie_oss_ref.wav`：专为本开源项目独立生成的合成参考音（由 Google Flow 生成，与「地图饼」主频道声线完全隔离），仅作开源示例测试与复现使用。
+  - `examples/xinhai-revolution/public/voiceover/S01–S39.mp3`：使用 **Fish Speech S2 Pro** 在 **Fish Audio Research License**（非商业 / 科研许可）下生成的示例旁白音频。**仅限非商业演示、学习与本地复现测试使用**，禁止用于训练或改进任何基础生成式 AI 模型；如需商业用途，请替换为具备商业授权的 TTS（如 Azure TTS、Fish Audio 商业授权或真人配音）。
 - **品牌保留**：「地图饼 / MapPie」频道名称、视觉标识及主频道专属声线不属于 MIT 授权范围，不得冒用官方名义发布内容。
 
 ---
@@ -50,5 +51,5 @@
 - **Remotion**（`@remotion/*`、`remotion`）：遵循 [Remotion License](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)。**特别提示**：个人、非营利组织及 **3 人及以下公司**可免费使用；**4 人及以上商业公司**在生产环境使用 Remotion 渲染视频须另行向 Remotion 购买商业许可。
 - **Blender**（外部独立进程调用渲染 3D 晕渲）：**GNU GPL-3.0**。
 - **FFmpeg**（外部独立进程调用音视频处理）：**LGPL-2.1+ / GPL-2.0+**。
-- **Fish Speech S2 Pro**（可选，重新配音时使用）：代码遵循上游开源许可，模型权重许可见 [fishaudio/s2-pro](https://huggingface.co/fishaudio/s2-pro)。
+- **Fish Speech S2 Pro**（可选，重新配音时使用）：遵循 **Fish Audio Research License Agreement**（`Copyright © 39 AI, INC.`，**仅限科研与非商业用途免费**；任何商业用途须另行联系 `business@fish.audio` 获取商业许可，且禁止使用模型或其输出训练/改进其他基础生成式 AI 模型）。本仓库不包含 Fish Speech 源码或权重，用户亦可切换至 `--engine azure` 或其他商业合规 TTS 引擎。
 - **faster-whisper / OpenAI Whisper**（可选，字幕对齐时使用）：**MIT License**。

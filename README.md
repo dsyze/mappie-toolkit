@@ -107,7 +107,8 @@ npx remotion render XinhaiRevolution out/final-1080p.mp4 --crf=16 --gl=angle --c
 
 完整第三方素材、数据源、字体、配乐与上游软件许可清单请见 **[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)**。核心要点：
 
-- **源代码与开源示例配音**：采用 [MIT License](LICENSE) 开源（示例配音为独立生成的开源专属声线，与主频道声线完全隔离）。
+- **源代码**：采用 [MIT License](LICENSE) 开源。
+- **开源示例语音**：`public/voiceover/S01–S39.mp3` 为独立合成声线经 **Fish Speech S2 Pro** 生成（与主频道声线完全隔离），遵循 Fish Audio Research License **仅限非商业演示、学习与本地复现**，商业用途请替换为合规商业 TTS 或真人录音。
 - **示例工程第三方素材**：
   - 7 张历史照片均取自 Wikimedia Commons **公有领域（Public Domain）**，逐张来源与校验哈希记录在 `examples/xinhai-revolution/photo-sources.json`。
   - 示例配乐采用 Kevin MacLeod《Crusade - Heavy Industry》（**CC BY 4.0**，使用请按要求署名）。
