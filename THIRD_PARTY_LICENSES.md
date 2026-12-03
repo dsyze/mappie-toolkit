@@ -39,7 +39,7 @@
 | 素材 | 来源 | 许可 | 使用要求 |
 |---|---|---|---|
 | `public/basemap.jpg`（16K 底图） | 由本仓库 `tools/map/` 基于 Copernicus DEM + Natural Earth 渲染合成 | 数据遵循 Copernicus + Public Domain；脚本遵循 MIT | 发布成片时保留 Copernicus DEM 署名 |
-| `public/bgm.mp3` | **Kevin MacLeod** — *Crusade - Heavy Industry*（incompetech.com） | **CC BY 4.0**（Creative Commons Attribution 4.0 International） | 使用或二次发布时须在简介中署名：`Crusade - Heavy Industry by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)` |
+| `public/Kevin MacLeod - Crusade - Heavy Industry.mp3` | **Kevin MacLeod** — *Crusade - Heavy Industry*（incompetech.com） | **CC BY 4.0**（Creative Commons Attribution 4.0 International） | 使用或二次发布时须在简介中署名：`Crusade - Heavy Industry by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License (http://creativecommons.org/licenses/by/4.0/)` |
 | `public/fonts/NotoSerifSC-Bold.otf` / `Black.otf` | Google Noto Fonts（思源宋体） | **SIL Open Font License 1.1 (OFL-1.1)** | 免费商用与再分发，不得单独出售字体文件本身 |
 
 ---

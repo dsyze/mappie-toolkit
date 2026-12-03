@@ -30,7 +30,7 @@ examples/*/build/check-layout/
 examples/*/build/provs.json
 examples/*/build/*.log
 examples/*/public/basemap.jpg
-examples/*/public/bgm.mp3
+examples/*/public/*.mp3
 examples/*/public/fonts/
 examples/*/public/media/
 *.mp4

@@ -26,8 +26,8 @@ import { SceneSpec, TIMING, VOICE } from "./story";
 // 071 辛亥革命全景篇：骨架拷自 087（src/、scripts/），底图「中国全境」（067）、「南海诸岛」附图框（src/Inset.tsx）、半分辨率预览底图照 067。
 const VO_DIR = LANG === "en" ? "voiceover-en" : "voiceover";
 // 配乐（见 docs/AUTHORITY.md §4「配乐」）：Kevin MacLeod「Crusade - Heavy Industry」（CC BY 4.0，同 064–067、081；script.md「已定」第 6 项）
-const BGM = LANG === "en" ? "bgm-en.mp3" : "bgm.mp3";
-// public/bgm.mp3：067 public/bgm.mp3 的硬链接（与 054 同一文件：去尾静音剪到 555 秒、两遍首尾相接、接缝 6 秒交叉淡化、-16 LUFS）
+const BGM = "Kevin MacLeod - Crusade - Heavy Industry.mp3";
+// CC BY 4.0 配乐（Kevin MacLeod, incompetech.com），已预处理为 -16 LUFS（见 Release 素材包）
 const HAS_BGM = true;
 
 // animatic：是否显示左下角「动态分镜 · 场景号 · 时间码」标识，并用半分辨率底图（审阅预览用，成品不显示）
