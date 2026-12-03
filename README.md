@@ -93,10 +93,10 @@ npm run lint
 node ../../tools/map/check_layout.mjs .
 
 # 渲染 540p 快速预览
-npx remotion render XinhaiRevolution out/preview-540p.mp4 --scale=0.5 --concurrency=4
+npx remotion render XinhaiRevolution out/preview-540p.mp4 --scale=0.5 --gl=angle --concurrency=2
 
-# 渲染 1080p 成片
-npx remotion render XinhaiRevolution out/final-1080p.mp4 --concurrency=4
+# 渲染 1080p 成片（16K 大底图建议 --concurrency=2 --gl=angle 避免显存争抢）
+npx remotion render XinhaiRevolution out/final-1080p.mp4 --crf=16 --gl=angle --concurrency=2 --timeout=180000
 ```
 
 > **提示**：为了保持 Git 仓库轻量，16K 高清底图（`public/basemap.jpg`）、开源字体（`NotoSerifSC`）与 CC BY 4.0 配乐（`bgm.mp3`）未直接提交到 Git，示例默认附带轻量 `basemap_half.jpg` 供开箱预览；高清资产可通过脚本重建或从 GitHub Releases 下载。
